@@ -11,4 +11,5 @@ Here is the basic workflow for completing the assignments:
 4. When you are ready to submit your assignment, create a pull request
 5. Complete your pull request (merge branch into master) in GitHub.com
 
-You're all done! 👏 
+You're all done! 👏   
+You don't have to turn anything in on Canvas 🤘, just make sure everything looks good on Github (check out your public website on Github pages) by the due date for the assignment.
