@@ -3,15 +3,19 @@
 ### Intro
 This first assignment will get you set up with a web page and your first map! 🗺 🙌  
 
-To get started, first work your way through step 1 of the [DUSPviz tutorial](http://duspviz.mit.edu/web-map-workshop/leaflet-js/)
+### Task  
+#### 1.  Read through the introduction to web mapping in the [DUSPviz tutorial](http://duspviz.mit.edu/web-map-workshop/leaflet-js/).  
+There is a lot of good content and links to additional resources in there.  
 
-### Task
-**1.  Add a nice header to the top of the page**  
+#### 2. Work your way through step 1 of the tutorial
+You should have a working web map (similar to the [example](http://duspviz.mit.edu/sessions/leaflet/leaflet-intro/map1.html)) at the end of step 1.
+
+#### 3. Add a nice header to the top of the page
 Style this header however you like but make sure to include at least the following items:  
 * Map title  
 * Course information (course name, your name, etc.)  
 * A link to https://leafletjs.com using the text: "I built this with Leaflet"  
 
-**2.  Make the map full-screen**  
+#### 4.  Make the map full-screen
 Notice that there is a small border around the map. Alter the CSS so that the map fills the entire page.  
 * 🤓: try searching online for "full screen leaflet map" or something to that effect.
