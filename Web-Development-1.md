@@ -1,5 +1,3 @@
-# Web Development 1
-
 ### Intro
 This first assignment will get you set up with a web page and your first map! 🗺 🙌  
 
