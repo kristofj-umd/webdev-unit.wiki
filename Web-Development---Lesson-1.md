@@ -13,6 +13,9 @@ There is a lot of good content and links to additional resources in there.
 ### 2. Work your way through step 1 of the tutorial
 You should have a working web map (similar to the [example](http://duspviz.mit.edu/sessions/leaflet/leaflet-intro/map1.html)) at the end of step 1.
 
+***
+Do these last tasks in a separate file. Create a copy of `index.html` and name it `webdev1.html`
+
 ### 3. Add a nice header to the top of the page
 Style this header however you like but make sure to include at least the following items:  
 * Map title  
