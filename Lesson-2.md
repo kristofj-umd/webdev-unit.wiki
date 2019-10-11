@@ -4,6 +4,7 @@ Name your branch and pull request for this assignment `webdev2`.
 
 ## Resources
 * [Leaflet documentation](https://leafletjs.com/reference-1.5.0.html)
+* [CSV - wikipedia](https://en.wikipedia.org/wiki/Comma-separated_values)
 
 ## Task   
 ### 1. Work your way through step 2 of the tutorial
