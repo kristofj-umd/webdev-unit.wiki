@@ -1,5 +1,5 @@
 ## Intro
-This third assignment focuses on interactivity. You will create popups and learn how to handle events as your user manipulates the map.
+This third assignment focuses on interactivity. You will create popups and learn how to handle events as your user manipulates the map.  
 Name your branch and pull request for this assignment `webdev3`.
 
 ## Resources
@@ -10,11 +10,18 @@ Name your branch and pull request for this assignment `webdev3`.
 You should have a working web map (similar to the [example](http://duspviz.mit.edu/sessions/leaflet/leaflet-intro/map4.html)) at the end of step 4.
 
 ***
-Do these last tasks by starting where you left off with `webdev1.html`. Create a copy of `webdev1.html` and name it `webdev2.html`
-### 2. Load spreadsheet (CSV) data as leaflet markers
-* Try Googling "leaflet csv" for a number of options
-* One of the most basic of these is leaflet-omnivore (which handles much more than just CSV files)
+Do these last tasks by starting where you left off with `webdev1.html`. Create a copy of `webdev1.html` and name it `webdev3.html`
+### 2. Change map focus to Duluth
+* Update the latitude and longitude that sets the map's center
+* Update the map zoom as necessary
 
-### 3. Add styling to markers
-* Use the this [airport.png](https://github.com/gis4533-fall2019/webdev-unit/blob/master/airport.png) image file
-* 🤓: Refer to this tutorial for an example of how to do this: https://leafletjs.com/examples/custom-icons/
+### 3. Change the basemap
+* Visit http://leaflet-extras.github.io/leaflet-providers/preview/
+* Have fun playing around with different basemaps that are available to use in Leaflet
+
+### 4. Create spatial features to represent locations in Duluth
+* Add 3 spatial features to the map (similar to what you did in the tutorial)
+* Create popups for each of them
+
+### 5. Display and update latitude and longitude as mouse cursor moves around map
+* 
