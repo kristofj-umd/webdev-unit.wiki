@@ -22,6 +22,9 @@ Do these last tasks by starting where you left off with `webdev1.html`. Create a
 ### 4. Create spatial features to represent locations in Duluth
 * Add 3 spatial features to the map (similar to what you did in the tutorial)
 * Create popups for each of them
+  * Make sure at least one of these popups is formatted using HTML
 
-### 5. Display and update latitude and longitude as mouse cursor moves around map
-* 
+### 5. Display the latitude and longitude coordinates of the mouse cursor as it moves around the map
+* This will involve creating an HTML element, styling it with CSS, and generating the content for it with JavaScript
+* 🤓 : You will need to capture a map interaction event. Look through https://leafletjs.com/reference-1.5.0.html#map-event for which events will prove helpful here.
+* Remember, Google is your friend; try searching for "leaflet show coordinates on mouse move"
