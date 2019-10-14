@@ -2,6 +2,7 @@ _This page explains how to get going on these web development assignments_
 
 #### 1. Create a new repository on Github
 This will be your project space for all of the web development assignments
+Check the box to initialize the repo with a `README.md`
 
 #### 2. Enable [Github Pages](https://guides.github.com/features/pages/) on your repository
 Use `master branch` as source for your site.  
