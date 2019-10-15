@@ -28,3 +28,5 @@ Style this header however you like but make sure to include at least the followi
 ### 5.  Make the map full-screen
 Notice that there is a small border around the map. Alter the CSS so that the map fills the entire page.  
 * 🤓: try searching online for "full screen leaflet map" or something to that effect.
+
+#### Your final map might look something [like this](https://kristofj-umd.github.io/webdev-f19/assignments/webdev1.html)
