@@ -36,5 +36,7 @@ Do these last tasks by starting where you left off with `webdev1.html`. Create a
 * In case it wasn't already obvious, you've created a thematic map. That means you might need to update your basemap to something more plain and subdued (think _figure-ground_).
 * Also update some of the other aspects of your map, such as the map extent (so you can see all of the precincts), your map title, etc.
 
+#### Your final map might look something [like this](https://kristofj-umd.github.io/webdev-f19/assignments/webdev4.html)
+
 ## BONUS - 5pts EXTRA CREDIT
 Add a legend for your precincts symbology
