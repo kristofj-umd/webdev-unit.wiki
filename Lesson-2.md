@@ -19,3 +19,5 @@ Do these last tasks by starting where you left off with `webdev1.html`. Create a
 ### 3. Add styling to markers
 * Use the this [airport.png](https://github.com/gis4533-fall2019/webdev-unit/blob/master/airport.png) image file
 * 🤓: Refer to this tutorial for an example of how to do this: https://leafletjs.com/examples/custom-icons/
+
+#### Your final map might look something [like this](https://kristofj-umd.github.io/webdev-f19/assignments/webdev2.html)
