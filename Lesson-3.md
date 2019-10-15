@@ -30,3 +30,7 @@ Do these last tasks by starting where you left off with `webdev1.html`. Create a
 * Remember, Google is your friend; try searching for "leaflet show coordinates on mouse move"
 
 #### Your final map might look something [like this](https://kristofj-umd.github.io/webdev-f19/assignments/webdev3.html)
+
+## BONUS: 10pts EXTRA CREDIT
+Capture another user interaction: when the user clicks the map, search for what is at that location.
+* You could use the [Mapbox Geocoding API](https://docs.mapbox.com/api/search/#geocoding) to run a request to their reverse geocoder.
