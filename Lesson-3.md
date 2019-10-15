@@ -28,3 +28,5 @@ Do these last tasks by starting where you left off with `webdev1.html`. Create a
 * This will involve creating an HTML element, styling it with CSS, and generating the content for it with JavaScript
 * 🤓 : You will need to capture a map interaction event. Look through https://leafletjs.com/reference-1.5.0.html#map-event for which events will prove helpful here.
 * Remember, Google is your friend; try searching for "leaflet show coordinates on mouse move"
+
+#### Your final map might look something [like this](https://kristofj-umd.github.io/webdev-f19/assignments/webdev3.html)
