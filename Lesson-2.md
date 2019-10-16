@@ -13,6 +13,7 @@ You should have a working web map (similar to the [example](http://duspviz.mit.e
 ***
 Do these last tasks by starting where you left off with `webdev1.html`. Create a copy of `webdev1.html` and name it `webdev2.html`
 ### 2. Load spreadsheet (CSV) data as leaflet markers
+* [Download `airport.csv` data here](https://github.com/gis4533-fall2019/webdev-unit/blob/master/airports.csv)
 * Try Googling "leaflet csv" for a number of options
 * One of the most basic of these is leaflet-omnivore (which handles much more than just CSV files)
 
