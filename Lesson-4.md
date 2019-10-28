@@ -13,7 +13,9 @@ Name your branch and pull request for this assignment `webdev4`.
 You should have a working web map (similar to the [example](http://duspviz.mit.edu/sessions/leaflet/leaflet-intro/map5.html)) at the end of step 5.
 
 ***
-Do these last tasks by starting where you left off with `webdev1.html`. Create a copy of `webdev1.html` and name it `webdev4.html`
+Do these last tasks by starting where you left off with `webdev1.html`. Create a copy of `webdev1.html` and name it `webdev4.html`  
+**Download the GeoJSON file you need for these tasks [here](https://github.com/gis4533-fall2019/webdev-unit/blob/master/duluth_precincts_WGS84.geojson)**
+
 ### 2. Change map focus to Duluth
 * Update the latitude and longitude that sets the map's center
 * Update the map zoom as necessary
