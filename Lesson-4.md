@@ -21,11 +21,12 @@ Do these last tasks by starting where you left off with `webdev1.html`. Create a
 * Update the map zoom as necessary
 
 ### 3. Load jQuery into web page
-- Just like in the tutorial, we need an additional JavaScript library--[jQuery](https://jquery.com)--to help us here
+- Just like in the tutorial, we need an additional JavaScript library--[jQuery](https://cdnjs.com/libraries/jquery/)--to help us here
+    - 🤓 : hover over the top option and click `copy script tag`
 
 ### 4. Update existing code to fit your needs
 * As mentioned before, much of web development ([and programming in general](https://pics.me.me/codeit-google-until-youfinda-stackoverflow-answerwith-code-to-copy-paste-34126823.png)) operates on the premise of finding existing code that does _most_ of what you need, copying it to your codebase, and then updating as you see fit.
-* So, to help you learn by way of example, copy-paste the JavaScript [code snippet here](https://github.com/gis4533-fall2019/webdev-unit/blob/master/precincts-geojson.js) into your `index.html` file
+* So, to help you learn by way of example, copy-paste the JavaScript [code snippet here](https://github.com/gis4533-fall2019/webdev-unit/blob/master/precincts-geojson.js) into your `webdev4.html` file
   - make sure you get this initial code up and running in Brackets before moving on
     - 🤓 : you will likely need to change the path to the GeoJSON file, unless your folder structure matches mine
   - read through the code and the comments so you have an idea of how it is functioning
