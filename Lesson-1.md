@@ -19,8 +19,9 @@ Do these last tasks in a separate file. Create a copy of `index.html` and name i
 ### 3. Update Leaflet to latest version
 * Visit https://leafletjs.com/download.html to find the latest version of leaflet. Replace the version used by the DUSPviz tutorial with this latest version.
 
-### 4. Add a nice header to the top of the page
-Style this header however you like but make sure to include at least the following items:  
+### 4. Add banner/textbox (`<nav>`) to the page
+There are lots of options for going about this, such as a [header](https://kristofj-umd.github.io/webdev-f19/assignments/webdev1.html), [floating panel](https://kristofj-umd.github.io/webdev-f19/assignments/webdev1-floatingpanel.html), or [side panel](https://kristofj-umd.github.io/webdev-f19/assignments/webdev1-sidepanel.html)  
+Style this item however you like but make sure to include at least the following items:  
 * Map title  
 * Course information (course name, your name, etc.)  
 * A link to https://leafletjs.com using the text: "I built this with Leaflet"  
