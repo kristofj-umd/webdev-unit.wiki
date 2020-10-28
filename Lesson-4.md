@@ -32,9 +32,8 @@ Do these last tasks by starting where you left off with `webdev1.html`. Create a
   - read through the code and the comments so you have an idea of how it is functioning
 
 ### 5. Symbolize Duluth Republican-Democratic voting results using diverging color scheme
-* Remove the existing symbolization and create a diverging symbology based the democrat or republic vote as a percent of the total vote.
-* Use Colorbrewer's 5-class Red-Blue colors for this
-* http://colorbrewer2.org/#type=diverging&scheme=RdBu&n=5
+* Remove the existing symbolization and create a diverging symbology based on the DFL or republican vote as a percent of the total vote.
+* Use Colorbrewer's 5-class Red-Blue colors for this: http://colorbrewer2.org/#type=diverging&scheme=RdBu&n=5
 
 ### 6. Update basemap and extent
 * In case it wasn't already obvious, you've created a thematic map. That means you might need to update your basemap to something more plain and subdued (think _figure-ground_).
