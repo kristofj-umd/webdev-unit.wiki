@@ -19,6 +19,7 @@ Name your branch and pull request for this assignment `webdev5`.
 
 ### 2. Take a look through the examples in [this repository](https://github.com/gis4533-fall2019/webdev-unit/tree/master/webdev5-examples). 
 * Pay close attention to the different *services* and *layers* they use.
+* [View a directory of the example web maps](https://kristofj-umd.github.io/webdev-unit/webdev5-examples/)
 
 ### 3. Then visit the [MN Geospatial Commons](https://gisdata.mn.gov). 
 * Search for and download a dataset of your choice.
