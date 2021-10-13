@@ -1,33 +1,35 @@
 ## Intro
 This first assignment will get you set up with a web page and your first map! 🗺 🙌  
-Name your branch and pull request for this assignment `webdev1`.
 
 ## Resources
-* [Leaflet documentation](https://leafletjs.com/reference-1.5.0.html)
-* [DUSPviz tutorial](http://duspviz.mit.edu/web-map-workshop/leaflet-js/)
+* [Web Dev Workflow](https://docs.google.com/document/d/1biN32LAFqw91E21Daa0YyvL7IR7R36uWMwCeAulpqhQ)
+* [Leaflet documentation](https://leafletjs.com/reference-1.7.1.html)
+* [Leaflet tutorial](https://geobgu.xyz/web-mapping2/leaflet.html#leaflet)
 
-## Task  
-### 1.  Read through the introduction to web mapping in the [DUSPviz tutorial](http://duspviz.mit.edu/web-map-workshop/leaflet-js/).  
+## Task - Tutorial
+### 1.  Read through the first portion of chapter 6 (6.1 - 6.4) in the [Leaflet tutorial](https://geobgu.xyz/web-mapping2/leaflet.html#leaflet).  
 There is a lot of good content and links to additional resources in there.  
 
-### 2. Work your way through step 1 of the tutorial
-You should have a working web map (similar to the [example](http://duspviz.mit.edu/sessions/leaflet/leaflet-intro/map1.html)) at the end of step 1.
+### 2. Work your way through [section 6.5 Creating a basic web map](https://geobgu.xyz/web-mapping2/leaflet.html#creating-a-basic-web-map) of the tutorial
+You should have a working web map (similar to the [example](https://geobgu.xyz/web-mapping2/examples/example-06-02.html)).
 
 ***
-Do these last tasks in a separate file. Create a copy of `index.html` and name it `webdev1.html`
+## Task - Assignment
 
-### 3. Update Leaflet to latest version
-* Visit https://leafletjs.com/download.html to find the latest version of leaflet. Replace the version used by the DUSPviz tutorial with this latest version.
+### 3. Create your own leaflet map
+* Create a new sandbox, starting from a static template
+* Visit https://leafletjs.com/download.html to download the latest version of leaflet. 🍃 
+* Similar to the tutorial, create a basic leaflet map that:
+  - has a basemap (`L.tileLayer`)
+  - is centered on Duluth with an appropriate zoom level 👀 
+  - is full-screen
 
-### 4. Add banner/textbox (`<nav>`) to the page
+### 4. Add info panel or header (`<nav>`) to the page
 There are lots of options for going about this, such as a [header](https://kristofj-umd.github.io/webdev-f19/assignments/webdev1.html), [floating panel](https://kristofj-umd.github.io/webdev-f19/assignments/webdev1-floatingpanel.html), or [side panel](https://kristofj-umd.github.io/webdev-f19/assignments/webdev1-sidepanel.html)  
 Style this item however you like but make sure to include at least the following items:  
 * Map title  
 * Course information (course name, your name, etc.)  
 * A link to https://leafletjs.com using the text: "I built this with Leaflet"  
 
-### 5.  Make the map full-screen
-Notice that there is a small border around the map. Alter the CSS so that the map fills the entire page.  
-* 🤓: try searching online for "full screen leaflet map" or something to that effect.
-
-#### Your final map might look something [like this](https://kristofj-umd.github.io/webdev-f19/assignments/webdev1.html)
+#### Your final map might look something like this:
+![](https://github.com/kristofj-umd/webdev-unit/blob/master/webdev1.png)
