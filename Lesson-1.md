@@ -21,8 +21,10 @@ You should have a working web map (similar to the [example](https://geobgu.xyz/w
 * Visit https://leafletjs.com/download.html to download the latest version of leaflet. 🍃 
 * Similar to the tutorial, create a basic leaflet map that:
   - has a basemap (`L.tileLayer`)
+    * 🦴 🇺🇸 ! Check out the basemap options at [Leaflet-providers](http://leaflet-extras.github.io/leaflet-providers/preview/). Find one you like and use it in your map.
   - is centered on Duluth with an appropriate zoom level 👀 
   - is full-screen
+
 
 ### 4. Add info panel or header (`<nav>`) to the page
 There are lots of options for going about this, such as a [header](https://kristofj-umd.github.io/webdev-f19/assignments/webdev1.html), [floating panel](https://kristofj-umd.github.io/webdev-f19/assignments/webdev1-floatingpanel.html), or [side panel](https://kristofj-umd.github.io/webdev-f19/assignments/webdev1-sidepanel.html)  
@@ -30,6 +32,9 @@ Style this item however you like but make sure to include at least the following
 * Map title  
 * Course information (course name, your name, etc.)  
 * A link to https://leafletjs.com using the text: "I built this with Leaflet"  
+
+
+
 
 #### Your final map might look something like this:
 ![](https://github.com/kristofj-umd/webdev-unit/blob/master/webdev1.png)
