@@ -31,7 +31,10 @@ There are lots of options for going about this, such as a [header](https://krist
 Style this item however you like but make sure to include at least the following items:  
 * Map title  
 * Course information (course name, your name, etc.)  
-* A link to https://leafletjs.com using the text: "I built this with Leaflet"  
+* A description of the map:
+  - Use the text "I built this with Leaflet"
+  - Link this text to the Leaflet homepage (https://leafletjs.com)
+  - Or, even better, add the [Leaflet logo](https://leafletjs.com/docs/images/logo.png) as a link
 
 
 
