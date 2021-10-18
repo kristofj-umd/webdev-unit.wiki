@@ -19,6 +19,7 @@ You should have a working web map (similar to the [example](https://geobgu.xyz/w
 ### 3. Create your own leaflet map
 * Create a new sandbox, starting from a static template
 * Visit https://leafletjs.com/download.html to download the latest version of leaflet. 🍃 
+  - Use [this link](https://github.com/Leaflet/Leaflet/archive/refs/tags/v1.7.1.zip) to download Leaflet if the link above does not work.
 * Similar to the tutorial, create a basic leaflet map that:
   - has a basemap (`L.tileLayer`)
     * 🦴 🇺🇸 ! Check out the basemap options at [Leaflet-providers](http://leaflet-extras.github.io/leaflet-providers/preview/). Find one you like and use it in your map.
