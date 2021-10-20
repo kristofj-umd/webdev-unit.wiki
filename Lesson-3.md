@@ -13,7 +13,13 @@ This third assignment focuses on interactivity. You will create popups and learn
 ## Task - Assignment  
 This assignment will pick up where you left off with the previous one. So, to get started, fork the sandbox of your last web map. Don't forget to rename it.
 
-### 2. Add popups for each of the school markers
+### 2. Add popups for the point, line, and polygon
+* at least one of the popups needs to include some HTML
+
+### 3. Add popups for each of the school markers
+* the popup should display the school name, address, and website
+* format this information nicely
+* 🦴 🇺🇸 ! include a thumbnail photo of a couple of the schools in their popup
 
 
 ### 5. Display the latitude and longitude coordinates of the mouse cursor as it moves around the map
