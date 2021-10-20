@@ -16,7 +16,8 @@ This assignment will pick up where you left off with the previous one. So, to ge
 * You can use a site like [latlong.net](https://www.latlong.net/) or [geojson.io](http://geojson.io) to help you get the right coordinates for your shapes. Just remember 🤓: Leaflet orders their coordinates, `lng-lat`, rather than `lat-lng`.
 
 ### 3. Load spreadsheet (CSV) data as Leaflet markers
-* [Download `duluth_schools.csv` data here](https://github.com/kristofj-umd/webdev-unit/blob/master/duluth_schools.csv)
+* [Download `duluth_schools.csv` data here](https://raw.githubusercontent.com/kristofj-umd/webdev-unit/master/duluth_schools.csv) by right-clicking on the page > selecting `Save as...` > Comma Separated Values (CSV) file
+  - Be sure to add  this file to your sandbox so your map can use it.
   - This is data that I downloaded from the [MN Geocommons](https://gisdata.mn.gov/dataset/struc-school-program-locs) and re-formatted to include a limited number of columns and only public schools in Duluth. The source for this data is the "Minnesota Department of Education".
 * Try Googling "Leaflet csv" for a number of options
 * One of the most basic of these is leaflet-omnivore (which handles much more than just CSV files)
