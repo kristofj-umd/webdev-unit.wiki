@@ -22,5 +22,9 @@ This assignment will pick up where you left off with the previous one. So, to ge
 * One of the most basic of these is leaflet-omnivore (which handles much more than just CSV files)
 * You can also add the CSV data on your own and then use a library like [papaparse](https://www.papaparse.com/) to put it into a format that can be used to create markers.
 
+### 4. Finishing up
+* Update your description in your nav panel/header to better fit this map; something like "Public schools in Duluth, MN"
+* Update your map's attribution to include a citation for the school data
+
 #### Your final map might look something like this:
 ![](https://github.com/kristofj-umd/webdev-unit/blob/master/webdev2.png)
