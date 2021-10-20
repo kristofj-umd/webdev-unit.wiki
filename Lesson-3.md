@@ -6,11 +6,11 @@ This third assignment focuses on interactivity. You will create popups and learn
 * [Leaflet popup](https://leafletjs.com/reference-1.7.1.html#popup)
 * [Leaflet map events](https://leafletjs.com/reference-1.7.1.html#map-event)
 
-## Task - Tutorial
+## Tutorial
 ### 1. Work your way through sections [6.7 - Adding popups](https://geobgu.xyz/web-mapping2/leaflet.html#adding-popups) and [6.9 - Introducing map events](https://geobgu.xyz/web-mapping2/leaflet.html#introducing-map-events) of the tutorial. 
 [6.8 - Adding a description](https://geobgu.xyz/web-mapping2/leaflet.html#adding-a-description) is worth a look through, but is optional.
 
-## Task - Assignment  
+## Task  
 This assignment will pick up where you left off with the previous one. So, to get started, fork the sandbox of your last web map. Don't forget to rename it.
 
 ### 2. Add popups for the point, line, and polygon
