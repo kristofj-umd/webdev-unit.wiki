@@ -13,21 +13,30 @@ This third assignment focuses on interactivity. You will create popups and learn
 ## Task  
 This assignment will pick up where you left off with the previous one. So, to get started, fork the sandbox of your last web map. Don't forget to rename it.
 
-### 2. Add popups for the point, line, and polygon
-* at least one of the popups needs to include some HTML
-
-### 3. Add popups for each of the school markers
+### 2. Add popups for each of the school markers
 * the popup should display the school name, address, and website
 * format this information nicely
 * 🦴 🇺🇸 ! include a thumbnail photo of a couple of the schools in their popup
 
+### 3. Customize the icons for the schools
+* search around the internet to find an icon you can download
+  - [flaticons.com](flaticons.com), [pngtree.com](pngtree.com), or [freeicons.io](freeicons.io) might be good places to start
+  - be sure to pay attention to details regarding licensing. You may be provided with some text or HTML that you should add to your map.
+* create a new custom school icon using Leaflet
+  - [This tutorial](https://leafletjs.com/examples/custom-icons/) may be a helpful reference
+* use this new icon when rendering your Leaflet markers
+* 🦴 🇺🇸 ! use a separate icon for elementary, middle, and high schools
 
-### 5. Display the latitude and longitude coordinates of the mouse cursor as it moves around the map
+### 4. Display the latitude and longitude coordinates of the mouse cursor as it moves around the map
+* This is similar to what you did in [section 6.9 of the tutorial](https://geobgu.xyz/web-mapping2/leaflet.html#introducing-map-events). But rather than listening for the `click` event, you'll listen for the `mousemove` event.
 * This will involve creating an HTML element, styling it with CSS, and generating the content for it with JavaScript
-* 🤓 : You will need to capture a map interaction event. Look through https://leafletjs.com/reference-1.5.0.html#map-event for which events will prove helpful here.
 * Remember, Google is your friend; try searching for "leaflet show coordinates on mouse move"
 
-#### Your final map might look something [like this](https://kristofj-umd.github.io/webdev-f19/assignments/webdev3.html)
+### 5. Finishing up
+* remove the point, line, and polygon you added in `Lesson 2`
+* Update your description in your nav panel/header to better fit this map. Add something informing the user that they click on each of the schools to find additional information.
+
+#### Your final map might look something like this: ![](https://github.com/kristofj-umd/webdev-unit/blob/master/webdev3.png)
 
 ## BONUS: 10pts EXTRA CREDIT
 Capture another user interaction: when the user clicks the map, search for what is at that location.
