@@ -1,16 +1,17 @@
 ## Intro
 This fourth assignment introduces GeoJSON, the spatial data format of the web.  
-Name your branch and pull request for this assignment `webdev4`.
 
 ## Resources
-* [Leaflet documentation](https://leafletjs.com/reference-1.5.0.html)
+* [Leaflet documentation](https://leafletjs.com/reference-1.7.1.html)
 * [GeoJSON specification](https://geojson.org)
 * [GeoJSON data viewer](http://geojson.io)
 * [GeoJSON data portal](http://geojson.xyz)
 
-## Task   
-### 1. Work your way through step 5 of the tutorial
-You should have a working web map (similar to the [example](http://duspviz.mit.edu/sessions/leaflet/leaflet-intro/map5.html)) at the end of step 5.
+## Tutorial   
+### 1. Read through [Chapter 7: GeoJSON](https://web-mapping.surge.sh/geojson-1.html) in the tutorial.
+Take your time as you go; there is a lot of good information packed into this reading.
+* Follow along with [section 7.5: Adding GeoJSON to Leaflet map](https://web-mapping.surge.sh/geojson-1.html#adding-geojson-to-leaflet-map) to learn how to add GeoJSON to your map.
+* [optional] [section 7.6](https://web-mapping.surge.sh/geojson-1.html#geojson-viewer) If you complete a working GeoJSON viewer, include the link to your codesandbox for it, and you'll get 5 points of extra credit
 
 ***
 Do these last tasks by starting where you left off with `webdev1.html`. Create a copy of `webdev1.html` and name it `webdev4.html`  
