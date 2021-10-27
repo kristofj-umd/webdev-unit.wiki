@@ -16,7 +16,8 @@ Take your time as you go; there is a lot of good information packed into this re
 * You can skip the remaining sections
 
 ### 2. Read through [Chapter 8: Symbology and Interactivity](https://web-mapping.surge.sh/symbology-and-interactivity.html) in the tutorial.
-Read through all the sections in this chapter. It is more hands-on and less conceptual, and will be helpful in completing the tasks below.
+Read through section 8.5. It is more hands-on and less conceptual, and will be helpful in completing the tasks below.
+Sections 8.6 and 8.7 introduce some very interesting and powerful concepts but they are optional. 
 
 ## Task
 This assignment will pick up where you left off with the previous one. So, to get started, fork the sandbox of your last web map. Don't forget to rename it.
@@ -30,24 +31,23 @@ Similar to the school locations, I downloaded this data from the [MnGeoCommons](
   * Further simplify the data by specifying a coordinate precision in the export options by typing in `precision=0.001`
 
 ### 4. Add GeoJSON of Attendance Areas to map
+- Use [section 7.5: Adding GeoJSON to Leaflet map](https://web-mapping.surge.sh/geojson-1.html#adding-geojson-to-leaflet-map) tutorial and [the example provided by Leaflet](https://leafletjs.com/examples/geojson/) if you need help.
+  - 🤓 : remember to cite your sources!
 
+### 5. Update GeoJSON Styling
+Create a `style` function to customize the styling for your Attendance Areas.
+* To help distinguish the areas from one another consider using a random color generator. Lots of options are [listed here](https://stackoverflow.com/questions/1484506/random-color-generator)
 
-### 5. Update existing code to fit your needs
-* As mentioned before, much of web development ([and programming in general](https://pics.me.me/codeit-google-until-youfinda-stackoverflow-answerwith-code-to-copy-paste-34126823.png)) operates on the premise of finding existing code that does _most_ of what you need, copying it to your codebase, and then updating as you see fit.
-* So, to help you learn by way of example, copy-paste the JavaScript [code snippet here](https://github.com/gis4533-fall2019/webdev-unit/blob/master/precincts-geojson.js) into your `webdev4.html` file
-  - make sure you get this initial code up and running in Brackets before moving on
-    - 🤓 : you will likely need to change the path to the GeoJSON file, unless your folder structure matches mine
-  - read through the code and the comments so you have an idea of how it is functioning
+### 6. Add Popups to GeoJSON
+Add functionality so that when the user clicks on an attendance area, the schools for that area are listed in the popup.
 
-### 5. Symbolize Duluth Republican-Democratic voting results using diverging color scheme
-* Remove the existing symbolization and create a diverging symbology based on the DFL or republican vote as a percent of the total vote.
-* Use Colorbrewer's 5-class Red-Blue colors for this: http://colorbrewer2.org/#type=diverging&scheme=RdBu&n=5
-
-### 6. Update basemap and extent
+### 7. Finishing Up
+* Remove the map coordinates display
 * In case it wasn't already obvious, you've created a thematic map. That means you might need to update your basemap to something more plain and subdued (think _figure-ground_).
-* Also update some of the other aspects of your map, such as the map extent (so you can see all of the precincts), your map title, etc.
+* Also update some of the other aspects of your map, such as the map extent (so you can see all but the large northern attendance areas), your map title, etc.
 
-#### Your final map might look something [like this](https://kristofj-umd.github.io/webdev-f19/assignments/webdev4.html)
+#### Your final map might look something like this:
+![](https://github.com/kristofj-umd/webdev-unit/blob/master/webdev4.png)
 
-## BONUS - 5pts EXTRA CREDIT
+## BONUS - 5pts EXTRA CREDIT 
 Add a legend for your precincts symbology
