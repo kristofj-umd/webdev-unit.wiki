@@ -16,7 +16,7 @@ Take your time as you go; there is a lot of good information packed into this re
 * You can skip the remaining sections
 
 ### 2. Read through [Chapter 8: Symbology and Interactivity](https://web-mapping.surge.sh/symbology-and-interactivity.html) in the tutorial.
-Read through section 8.5. It is more hands-on and less conceptual, and will be helpful in completing the tasks below.
+Read all the way through section 8.5. It is more hands-on and less conceptual, and will be helpful in completing the tasks below.
 Sections 8.6 and 8.7 introduce some very interesting and powerful concepts but they are optional. 
 
 ## Task
