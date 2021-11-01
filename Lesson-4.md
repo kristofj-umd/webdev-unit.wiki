@@ -54,3 +54,5 @@ Integrate the `schools` and `attendance area` datasets by incorporating an inter
 Here are two possible ideas:
 #### Clicking on a school displays the attendance area for that school
 ![](https://github.com/kristofj-umd/webdev-unit/blob/master/webdev4-bonus-schools.gif)
+#### Clicking on an attendance area displays the schools for that area
+![](https://github.com/kristofj-umd/webdev-unit/blob/master/webdev4-bonus-areas.gif)
