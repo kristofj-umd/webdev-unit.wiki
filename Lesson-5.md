@@ -1,6 +1,5 @@
 ## Intro
 This fifth assignment introduces publishing layers from ArcGIS Pro and pulling them into your map. Layers published in this way are called _hosted_ layers, part of a broader term known as GIS services.  
-Name your branch and pull request for this assignment `webdev5`.
 
 ## Resources
 * [Introduction to sharing web layers](https://pro.arcgis.com/en/pro-app/help/sharing/overview/introduction-to-sharing-web-layers.htm)
@@ -25,9 +24,11 @@ Name your branch and pull request for this assignment `webdev5`.
 * Search for and download a dataset of your choice.
 
 ### 4. Load the dataset into ArcPro and publish it to ArcGIS Online
-* What type of layer (feature layer, image tile layer, or vector tile layer) you publish it as is up to you.
+* Give each of the layer types (feature layer, image tile layer, or vector tile layer) a try.
+* What type of layer you ultimately use in your map is up to you.
 
-### 5. Create a web map (using one of the examples in this repository) that displays your layer on the map.
+### 5. Add your layer to your Leaflet web map
+* Refer to any of the examples listed above in step 2 for guidance on how to accomplish this.
 * Pay attention to symbology, pop-ups, etc.
 
 ## BONUS - 5pts EXTRA CREDIT
