@@ -50,7 +50,7 @@ Add functionality so that when the user clicks on an attendance area, the school
 ![](https://github.com/kristofj-umd/webdev-unit/blob/master/webdev4.png)
 
 ## BONUS - 10pts EXTRA CREDIT 
-Integrate the schools and attendance area data sets by incorporating an interaction between them.
+Integrate the `schools` and `attendance area` datasets by incorporating an interaction between them.  
 Here are two possible ideas:
 #### Clicking on a school displays the attendance area for that school
 ![](https://github.com/kristofj-umd/webdev-unit/blob/master/webdev4-bonus-schools.gif)
