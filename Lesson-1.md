@@ -4,7 +4,7 @@ This first assignment will get you set up with a web page and your first map! �
 ## Resources
 * [Web Dev Workflow](https://docs.google.com/document/d/1biN32LAFqw91E21Daa0YyvL7IR7R36uWMwCeAulpqhQ)
 * [Leaflet documentation](https://leafletjs.com/reference-1.7.1.html)
-* [Leaflet tutorial](https://geobgu.xyz/web-mapping2/leaflet.html#leaflet)
+* [Leaflet tutorial](https://geobgu.xyz/web-mapping2/leaflet.html#leaflet)[^1]
 
 ## Task - Tutorial
 ### 1.  Read through the first portion of chapter 6 (6.1 - 6.4) in the [Leaflet tutorial](https://geobgu.xyz/web-mapping2/leaflet.html#leaflet).  
@@ -37,8 +37,9 @@ Style this item however you like but make sure to include at least the following
   - Link this text to the Leaflet homepage (https://leafletjs.com)
   - Or, even better, add the [Leaflet logo](https://leafletjs.com/docs/images/logo.png) as a link
 
-
+[^1]: All credit for the tutorials used in this unit goes to Dorman, Michael. “Introduction to Web Mapping.” Michael Dorman, https://geobgu.xyz/web-mapping2/. 
 
 
 #### Your final map might look something like this:
 ![](https://github.com/kristofj-umd/webdev-unit/blob/master/webdev1.png)
+
