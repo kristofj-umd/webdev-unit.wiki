@@ -9,11 +9,12 @@ This second assignment will get you working with the old familiar spatial data (
 ### 1. Work your way through section 6.6 of the tutorial, [Adding vector layers](https://geobgu.xyz/web-mapping2/leaflet.html#adding-vector-layers).
 
 ## Task - Assignment  
-This assignment will pick up where you left off with the previous one. So, to get started, fork the sandbox of your last web map.
+This assignment will pick up where you left off with the previous one. So, to get started, fork the Repl of your last web map.
 
 ### 2. Add your own point, line, and polygon to the map.
 * It's up to you what these shapes represent. If you need ideas, look at the basemap for reference and trace a road or a building or a park. Or draw your route to school. These could be made up or real spatial features. 
-* You can use a site like [latlong.net](https://www.latlong.net/) or [geojson.io](http://geojson.io) to help you get the right coordinates for your shapes. Just remember 🤓: Leaflet orders their coordinates, `lng-lat`, rather than `lat-lng`.
+* You can use a site like [latlong.net](https://www.latlong.net/) or [geojson.io](http://geojson.io) to help you get the right coordinates for your shapes.   
+Just remember 🤓: Leaflet orders their coordinates, `lng-lat`, rather than `lat-lng`.
 
 ### 3. Load spreadsheet (CSV) data as Leaflet markers
 * [Download `duluth_schools.csv` data here](https://raw.githubusercontent.com/kristofj-umd/webdev-unit/master/duluth_schools.csv) by right-clicking on the page > selecting `Save as...` > Comma Separated Values (CSV) file
