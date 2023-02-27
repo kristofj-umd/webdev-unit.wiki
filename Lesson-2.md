@@ -2,7 +2,7 @@
 This second assignment will get you working with the old familiar spatial data (ie. points, lines, and polygons) in a web mapping context.  📍 📌  You will also add data imported from a CSV spreadsheet to your map. 📋 
 
 ## Resources
-* [Leaflet documentation](https://leafletjs.com/reference-1.7.1.html)
+* [Leaflet documentation](https://leafletjs.com/reference.html)
 * [CSV - wikipedia](https://en.wikipedia.org/wiki/Comma-separated_values)
 
 ## Task - Tutorial   
