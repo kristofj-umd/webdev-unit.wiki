@@ -11,12 +11,12 @@ This third assignment focuses on interactivity. You will create popups and learn
 [6.8 - Adding a description](https://geobgu.xyz/web-mapping2/leaflet.html#adding-a-description) is worth a look through, but is optional.
 
 ## Task  
-This assignment will pick up where you left off with the previous one. So, to get started, fork the sandbox of your last web map. Don't forget to rename it.
+This assignment will pick up where you left off with the previous one. So, to get started, fork the Repl of your last web map. Don't forget to rename it.
 
 ### 2. Add popups for each of the school markers
 * the popup should display the school name, address, and website
 * format this information nicely
-* 🦴 🇺🇸 ! include a thumbnail photo of a couple of the schools in their popup
+* 🦴 🇺🇸 ! include a thumbnail photo 🖼️ of a couple of the schools in their popup
 
 ### 3. Customize the icons for the schools
 * search around the internet to find an icon you can download
@@ -34,7 +34,7 @@ This assignment will pick up where you left off with the previous one. So, to ge
 
 ### 5. Finishing up
 * remove the point, line, and polygon you added in `Lesson 2`
-* Update your description in your nav panel/header to better fit this map. Add something informing the user that they click on each of the schools to find additional information.
+* Update your description in your nav panel/header to better fit this map. Add something informing the user that they can click on each of the schools to find additional information.
 
 #### Your final map might look something like this: ![](https://github.com/kristofj-umd/webdev-unit/blob/master/webdev3.png)
 
