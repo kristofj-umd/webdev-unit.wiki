@@ -11,7 +11,7 @@ This fourth assignment introduces GeoJSON, the spatial data format of the web.
 ### 1. Read through [Chapter 7: GeoJSON](https://web-mapping.surge.sh/geojson-1.html) in the tutorial.
 Take your time as you go; there is a lot of good information packed into this reading.
 * Follow along with [section 7.5: Adding GeoJSON to Leaflet map](https://web-mapping.surge.sh/geojson-1.html#adding-geojson-to-leaflet-map) to learn how to add GeoJSON to your map.
-* [optional] [section 7.6](https://web-mapping.surge.sh/geojson-1.html#geojson-viewer) If you complete a working GeoJSON viewer, include the link to your codesandbox for it, and you'll get 5 points of extra credit
+* [optional] [section 7.6](https://web-mapping.surge.sh/geojson-1.html#geojson-viewer) If you complete a working GeoJSON viewer, include the link to your Repl for it, and you'll get 5 points of extra credit
 * Learn about asynchronous nature of JavaScript in [section 7.7](https://web-mapping.surge.sh/geojson-1.html#ajax)
 * You can skip the remaining sections
 
@@ -20,7 +20,7 @@ Read all the way through section 8.5. It is more hands-on and less conceptual, a
 Sections 8.6 and 8.7 introduce some very interesting and powerful concepts but they are optional. 
 
 ## Task
-This assignment will pick up where you left off with the previous one. So, to get started, fork the sandbox of your last web map. Don't forget to rename it.
+This assignment will pick up where you left off with the previous one. So, to get started, fork the Repl of your last web map. Don't forget to rename it.
 
 ### 3. Download and simplify School Attendance Area Boundaries
 Similar to the school locations, I downloaded this data from the [MnGeoCommons](https://gisdata.mn.gov/dataset/bdry-school-attendance-areas). The source is the same ("Minnesota Department of Education"). The data has been filtered to the Duluth Public School District and re-projected to WGS 84 (EPSG:4326) to make it compatible with our Leaflet map.
